@@ -5,13 +5,21 @@ import scrollRevealVariants from './scrollRevealVariants';
 
 const projects = [
   {
-    title: { id: 'Aplikasi Medical Check-Up', en: 'Medical Check-Up Application' },
+    title: { id: 'MCU-Care — Aplikasi Medical Check-Up', en: 'MCU-Care — Medical Check-Up Application' },
     problem: {
-      id: 'Merapikan pencatatan dan pemantauan alur pemeriksaan kesehatan karyawan.',
-      en: 'Organizes employee health-check records and examination workflows.'
+      id: 'Mengelola persiapan klinik, jadwal pemeriksaan, dan tiket MCU pasien dalam satu alur.',
+      en: 'Manages clinic preparation, examination schedules, and patient MCU tickets in one workflow.'
     },
-    technologies: 'Laravel, React',
-    role: { id: 'Pengembangan aplikasi dan integrasi antarmuka.', en: 'Application development and interface integration.' }
+    technologies: 'Laravel, Dart, Flutter',
+    role: {
+      id: 'Pengembangan backend dengan Laravel dan aplikasi mobile dengan Dart/Flutter.',
+      en: 'Backend development with Laravel and mobile app development with Dart/Flutter.'
+    },
+    image: 'mcu-care.png',
+    alt: {
+      id: 'Mockup MCU-Care yang menampilkan dashboard klinik dan e-tiket MCU di aplikasi mobile',
+      en: 'MCU-Care mockup showing the clinic dashboard and an MCU e-ticket in the mobile app'
+    }
   },
   {
     title: { id: 'Website SPMI / Web Mutu Politeknik Kartini Jakarta', en: 'SPMI / Quality Assurance Website — Politeknik Kartini Jakarta' },
