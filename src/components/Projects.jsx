@@ -5,6 +5,23 @@ import scrollRevealVariants from './scrollRevealVariants';
 
 const projects = [
   {
+    title: { id: 'Portal Pendaftaran Mandiri Pasien SIMRS', en: 'SIMRS Self-Service Patient Registration Portal' },
+    problem: {
+      id: 'Memudahkan pasien mendaftar online, mengecek eligibilitas BPJS, check-in mandiri, dan mengambil antrean tanpa harus mengantre di loket.',
+      en: 'Helps patients register online, check BPJS eligibility, check in, and get a queue number without waiting at the registration desk.'
+    },
+    technologies: 'Go (Golang), React, Dart, Flutter',
+    role: {
+      id: 'Pengembangan backend dengan Go, portal web dengan React, dan aplikasi mobile dengan Dart/Flutter yang terintegrasi dengan SIMRS.',
+      en: 'Backend development with Go, a React web portal, and a Dart/Flutter mobile app integrated with SIMRS.'
+    },
+    image: 'simrs-patient-portal.png',
+    alt: {
+      id: 'Portal pendaftaran mandiri pasien SIMRS di desktop dan ponsel',
+      en: 'SIMRS self-service patient registration portal on desktop and mobile'
+    }
+  },
+  {
     title: { id: 'MCU-Care — Aplikasi Medical Check-Up', en: 'MCU-Care — Medical Check-Up Application' },
     problem: {
       id: 'Mengelola persiapan klinik, jadwal pemeriksaan, dan tiket MCU pasien dalam satu alur.',
