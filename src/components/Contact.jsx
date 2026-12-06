@@ -58,7 +58,7 @@ const Contact = () => {
             </div>
             <div className="wrapper">
               <h3 className="h4 contact-item-title">{t('contact_address')}</h3>
-              <address className="contact-info">{lang === 'id' ? 'Jawa Barat & Jakarta' : 'West Java & Jakarta'}</address>
+              <address className="contact-info">{lang === 'id' ? 'Jawa Barat' : 'West Java'}</address>
             </div>
           </li>
 
@@ -68,7 +68,7 @@ const Contact = () => {
             </div>
             <div className="wrapper">
               <h3 className="h4 contact-item-title">{t('contact_phone')}</h3>
-              <a href="https://wa.me/6287714001013" className="contact-info" target="_blank" rel="noopener noreferrer">WhatsApp 0877-1400-1013</a>
+              <a href="https://wa.me/6287785843841" className="contact-info" target="_blank" rel="noopener noreferrer">WhatsApp +62 877-8584-3841</a>
             </div>
           </li>
 
@@ -78,7 +78,7 @@ const Contact = () => {
             </div>
             <div className="wrapper">
               <h3 className="h4 contact-item-title">{t('contact_email')}</h3>
-              <a href="mailto:maffabiyyu@gmail.com" className="contact-info">maffabiyyu@gmail.com</a>
+              <a href="mailto:afifabiyu4@gmail.com" className="contact-info">afifabiyu4@gmail.com</a>
             </div>
           </li>
 

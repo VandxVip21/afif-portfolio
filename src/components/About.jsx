@@ -36,7 +36,7 @@ const About = () => {
         </p>
 
         <div className="btn-group">
-          <a href="https://wa.me/6287714001013" className="btn btn-secondary" target="_blank" rel="noopener noreferrer">{t('about_btn_hire')}</a>
+          <a href="https://wa.me/6287785843841" className="btn btn-secondary" target="_blank" rel="noopener noreferrer">{t('about_btn_hire')}</a>
 
           <a href="/assets/file/CV%20-%20Muhammad%20Afif%20Abiyyu.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-primary">{t('about_btn_cv')}</a>
         </div>

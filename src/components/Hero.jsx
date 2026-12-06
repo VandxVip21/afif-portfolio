@@ -35,8 +35,8 @@ const Hero = () => {
         <h2 className="h2 hero-title">{t('hero_title')}</h2>
         <p className="section-text" style={{ marginBottom: '2rem' }}>{t('hero_subtitle')}</p>
         <div className="hero-actions">
-          <a href="https://wa.me/6287714001013" className="btn btn-primary" target="_blank" rel="noopener noreferrer">{t('hero_btn')}</a>
-          <a href="mailto:maffabiyyu@gmail.com" className="btn btn-secondary">{t('hero_email')}</a>
+          <a href="https://wa.me/6287785843841" className="btn btn-primary" target="_blank" rel="noopener noreferrer">{t('hero_btn')}</a>
+          <a href="mailto:afifabiyu4@gmail.com" className="btn btn-secondary">{t('hero_email')}</a>
           <a href="/assets/file/CV%20-%20Muhammad%20Afif%20Abiyyu.pdf" className="btn btn-secondary" target="_blank" rel="noopener noreferrer">{t('about_btn_cv')}</a>
         </div>
       </ScrollReveal>
